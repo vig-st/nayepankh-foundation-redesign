@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NayePankh Foundation — Giving Wings to Dreams. Youth-led NGO empowering communities since COVID-19.">
+  <title>NayePankh Foundation | Giving Wings to Dreams</title>
+  
+  <!-- Preload Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+  
+  <!-- Prevent FOUC for Dark Mode -->
+  <script>
+    (function(){
+      var t = localStorage.getItem('theme');
+      if(t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <div class="container nav-wrapper">
+      <a href="#" class="logo">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 2L11 13"></path>
+          <path d="M22 2L15 22L11 13L2 9L22 2Z"></path>
+        </svg>
+        Naye<span>Pankh</span>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#initiatives">Initiatives</a></li>
+          <li><a href="#impact">Impact</a></li>
+          <li><a href="#volunteer">Join Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-moon"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open Menu">
+          ☰
+        </button>
+        <a href="#donate" class="btn btn-primary" style="display: none;">Donate</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=2070&auto=format&fit=crop" alt="Children smiling">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content reveal">
+        <span class="hero-badge">80G & 12A Certified NGO</span>
+        <h1>Giving Wings to Dreams.</h1>
+        <p>A youth-led organization born during the COVID-19 relief efforts, committed to bringing smiles, education, and health to the underprivileged.</p>
+        <div class="hero-buttons">
+          <a href="#donate" class="btn btn-primary">Make a Donation</a>
+          <a href="#volunteer" class="btn btn-outline">Become a Volunteer</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container about-grid">
+      <div class="about-image reveal">
+        <img src="https://images.unsplash.com/photo-1593113514676-5fa428676234?q=80&w=2070&auto=format&fit=crop" alt="Volunteers distributing food">
+      </div>
+      <div class="about-content reveal" style="transition-delay: 0.2s">
+        <span class="section-badge">About Us</span>
+        <h2>Our Journey Began With a Promise to Help.</h2>
+        <p>NayePankh Foundation is a youth-led NGO that emerged out of necessity during the devastating COVID-19 pandemic. What started as relief efforts evolved into a full-scale movement when our official ground operations began on <strong>28 March 2021</strong>.</p>
+        <p>Today, we are a proud UP Government Registered NGO, relentlessly working to uplift marginalized communities across multiple cities.</p>
+        
+        <div class="cert-badges">
+          <div class="cert-badge">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            UP Govt. Registered
+          </div>
+          <div class="cert-badge">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            80G & 12A Certified
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission & Initiatives -->
+  <section id="initiatives" class="initiatives">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Our Mission</span>
+        <h2>Key Initiatives</h2>
+      </div>
+      
+      <div class="initiatives-grid">
+        <div class="initiative-card reveal">
+          <div class="initiative-icon">📚</div>
+          <h3>Education</h3>
+          <p>Providing essential educational resources, stationary, and schooling support to children who need it most.</p>
+        </div>
+        
+        <div class="initiative-card reveal" style="transition-delay: 0.1s">
+          <div class="initiative-icon">🩸</div>
+          <h3>Menstrual Hygiene</h3>
+          <p>Spreading awareness and distributing sanitary napkins to ensure proper menstrual health for women and girls.</p>
+        </div>
+        
+        <div class="initiative-card reveal" style="transition-delay: 0.2s">
+          <div class="initiative-icon">🍲</div>
+          <h3>Food Distribution</h3>
+          <p>Organizing mass food drives and daily ration distribution to eradicate hunger in slum areas.</p>
+        </div>
+        
+        <div class="initiative-card reveal" style="transition-delay: 0.3s">
+          <div class="initiative-icon">👕</div>
+          <h3>Clothing Drives</h3>
+          <p>Running winter clothing donation camps to provide warmth and dignity to the homeless.</p>
+        </div>
+        
+        <div class="initiative-card reveal" style="transition-delay: 0.4s">
+          <div class="initiative-icon">🐾</div>
+          <h3>Animal Welfare</h3>
+          <p>Feeding, rescuing, and providing medical aid to stray animals living in harsh street conditions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact Section -->
+  <section id="impact" class="impact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Our Reach</span>
+        <h2>Creating Real Change</h2>
+      </div>
+      
+      <div class="impact-grid">
+        <div class="impact-item reveal">
+          <span class="counter" data-target="200000">0</span>
+          <p>People Impacted</p>
+        </div>
+        <div class="impact-item reveal" style="transition-delay: 0.1s">
+          <span class="counter" data-target="2021">0</span>
+          <p>Year Established</p>
+        </div>
+        <div class="impact-item reveal" style="transition-delay: 0.2s">
+          <span class="counter" data-target="5">0</span>
+          <p>Core Causes</p>
+        </div>
+        <div class="impact-item reveal" style="transition-delay: 0.3s">
+          <span class="counter" data-target="2">0</span>
+          <p>Major Cities (Kanpur, Ghaziabad+)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Volunteer & Contact & Donate -->
+  <section id="volunteer">
+    <div class="container volunteer-contact">
+      
+      <!-- Join Our Team Form -->
+      <div class="form-wrapper reveal">
+        <span class="section-badge">Join Us</span>
+        <h2 style="margin-bottom: 24px;">Become a Volunteer</h2>
+        <form id="volunteerForm">
+          <div class="form-group">
+            <label for="v-name">Full Name</label>
+            <input type="text" id="v-name" class="form-control" required placeholder="John Doe">
+          </div>
+          <div class="form-group">
+            <label for="v-email">Email Address</label>
+            <input type="email" id="v-email" class="form-control" required placeholder="john@example.com">
+          </div>
+          <div class="form-group">
+            <label for="v-city">City</label>
+            <input type="text" id="v-city" class="form-control" required placeholder="Kanpur">
+          </div>
+          <div class="form-group">
+            <label for="v-message">Why do you want to join?</label>
+            <textarea id="v-message" class="form-control" required placeholder="I want to make a difference..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Application</button>
+        </form>
+      </div>
+
+      <!-- Contact & Donate Info -->
+      <div class="contact-info-wrapper reveal" style="transition-delay: 0.2s" id="contact">
+        <span class="section-badge">Get in Touch</span>
+        <h2 style="margin-bottom: 32px;">Contact & Donate</h2>
+        
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h4>Operations</h4>
+            <p>Kanpur, Ghaziabad, and expanding to other cities.</p>
+          </div>
+        </div>
+        
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <h4>Email Us</h4>
+            <p><a href="mailto:contact@nayepankh.com">contact@nayepankh.com</a></p>
+          </div>
+        </div>
+        
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h4>Call Us</h4>
+            <p><a href="tel:+918318500748">+91 8318500748</a></p>
+          </div>
+        </div>
+
+        <div id="donate" style="margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--border);">
+          <h3 style="margin-bottom: 16px;">Support Our Cause</h3>
+          <p style="color: var(--text-muted); margin-bottom: 24px;">Your contribution helps us provide education, food, and medical relief. All donations are tax-exempted under 80G.</p>
+          <a href="upi://pay?pa=nayepankh@upi&pn=NayePankh%20Foundation" class="btn btn-primary" style="width: 100%;">Donate Now</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 2L11 13"></path>
+              <path d="M22 2L15 22L11 13L2 9L22 2Z"></path>
+            </svg>
+            Naye<span>Pankh</span>
+          </a>
+          <p>Empowering communities, spreading smiles, and giving wings to dreams since 2021.</p>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#initiatives">Initiatives</a></li>
+            <li><a href="#impact">Our Impact</a></li>
+            <li><a href="#volunteer">Volunteer</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul class="footer-links">
+            <li>80G & 12A Certified</li>
+            <li>UP Govt. Registered</li>
+            <li>Privacy Policy</li>
+            <li>Terms & Conditions</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 NayePankh Foundation. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
